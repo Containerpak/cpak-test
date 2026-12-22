@@ -4,7 +4,7 @@
   "name": "cpak-test",
   "description": "Experimenting with cpak(s)",
   "version": "0.0.1",
-  "image": "ghcr.io/containerpak/cpak-test@sha256:cc83d4c1963f9609ddc90546b685a3ef4bfc2226b53421acd9dc67d21ee5d1e8",
+  "image": "ghcr.io/containerpak/cpak-test@sha256:c5f022109dd14364c1fb829954756601ffd4ec2baa7867bc5cc8b576a80bc6b9",
   "binaries": [
     "/usr/bin/htop"
   ],
